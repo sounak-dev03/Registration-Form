@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Modern Registration Form</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="Registration_styling.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Panel -->
+        <div class="left-panel">
+
+            <h1>Create <br> Account</h1>
+
+            <p>
+                Join our platform and experience a
+                modern UI registration system with
+                beautiful animations and responsive
+                design.
+            </p>
+
+            <div class="illustration">
+                <i class="fa-solid fa-user-shield"></i>
+            </div>
+
+        </div>
+
+        <!-- Right Panel -->
+        <div class="form-container">
+
+            <form class="registration-form">
+
+                <h2>Register</h2>
+
+                <!-- Full Name -->
+                <div class="input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+
+                <!-- Username -->
+                <div class="input-box">
+                    <i class="fa-solid fa-at"></i>
+                    <input type="text" placeholder="Username" required>
+                </div>
+
+                <!-- Email -->
+                <div class="input-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Email" required>
+                </div>
+
+                <!-- Password -->
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Confirm Password" required>
+                </div>
+
+                <!-- Phone -->
+                <div class="input-box">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" placeholder="Phone Number">
+                </div>
+
+                <!-- Row -->
+                <div class="row">
+
+                    <!-- Gender -->
+                    <div class="gender-box">
+
+                        <label>Gender</label>
+
+                        <div class="gender-options">
+
+                            <label>
+                                <input type="radio" name="gender">
+                                Male
+                            </label>
+
+                            <label>
+                                <input type="radio" name="gender">
+                                Female
+                            </label>
+
+                            <label>
+                                <input type="radio" name="gender">
+                                Other
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- DOB -->
+                    <div class="dob-box">
+
+                        <label>Date of Birth</label>
+
+                        <input type="date">
+
+                    </div>
+
+                </div>
+
+                <!-- Country -->
+                <div class="select-box">
+
+                    <select required>
+
+                        <option value="">Select Country</option>
+                        <option>India</option>
+                        <option>USA</option>
+                        <option>UK</option>
+                        <option>Canada</option>
+                        <option>Australia</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Terms -->
+                <div class="terms">
+
+                    <label>
+                        <input type="checkbox" required>
+                        I accept the
+                        <a href="#">Terms & Conditions</a>
+                    </label>
+
+                </div>
+
+                <!-- Buttons -->
+                <button type="submit" class="btn">
+                    Register
+                </button>
+
+                <button type="reset" class="btn btn-reset">
+                    Reset
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="Registration_script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#0f172a;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+
+    position:relative;
+    padding:40px 0;
+}
+
+/* ------------------------------
+// Animated Background
+------------------------------ */
+body::before{
+    content:'';
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    background:linear-gradient(
+        135deg,
+        #06b6d4,
+        #3b82f6,
+        #9333ea
+    );
+
+    border-radius:50%;
+
+    filter:blur(140px);
+
+    opacity:0.7;
+
+    z-index:0;
+}
+
+/* ------------------------------
+   Container
+------------------------------ */
+.container{
+    width:95%;
+    max-width:1350px;
+
+    min-height:850px;
+
+    display:flex;
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+
+    position:relative;
+    z-index:10;
+}
+
+/* ------------------------------
+   Left Panel
+------------------------------ */
+.left-panel{
+    width:45%;
+
+    padding:70px;
+
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    background:rgba(255,255,255,0.03);
+}
+
+.left-panel h1{
+    font-size:5rem;
+
+    line-height:1.1;
+
+    margin-bottom:40px;
+
+    font-weight:700;
+}
+
+.left-panel p{
+    font-size:1.2rem;
+
+    line-height:2;
+
+    color:rgba(255,255,255,0.85);
+
+    max-width:450px;
+}
+
+.illustration{
+    margin-top:70px;
+
+    font-size:10rem;
+
+    color:white;
+
+    opacity:0.9;
+}
+
+/* ------------------------------
+   Form Container
+------------------------------ */
+.form-container{
+    width:55%;
+
+    padding:60px 70px;
+
+    overflow-y:auto;
+}
+
+/* ------------------------------
+   Form Heading
+------------------------------ */
+.registration-form h2{
+    text-align:center;
+
+    color:white;
+
+    font-size:4rem;
+
+    margin-bottom:50px;
+
+    font-weight:700;
+}
+
+/* ------------------------------
+   Input Fields
+------------------------------ */
+.input-box{
+    position:relative;
+
+    margin-bottom:32px;
+}
+
+.input-box i{
+    position:absolute;
+
+    left:20px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:#00d9ff;
+
+    font-size:1.1rem;
+}
+
+.input-box input{
+    width:100%;
+
+    padding:20px 20px 20px 60px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    background:transparent;
+
+    color:white;
+
+    font-size:1.1rem;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+.input-box input::placeholder{
+    color:rgba(255,255,255,0.7);
+}
+
+.input-box input:focus{
+    border-color:#00d9ff;
+
+    box-shadow:0 0 15px rgba(0,217,255,0.35);
+}
+
+/* ------------------------------
+   Row Layout
+------------------------------ */
+.row{
+    display:flex;
+
+    gap:25px;
+
+    margin-bottom:25px;
+}
+
+/* ------------------------------
+   Gender
+------------------------------ */
+.gender-box,
+.dob-box{
+    flex:1;
+
+    color:white;
+}
+
+.gender-box label,
+.dob-box label{
+    display:block;
+
+    margin-bottom:12px;
+
+    font-size:1rem;
+}
+
+.gender-options{
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+}
+
+.gender-options label{
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    cursor:pointer;
+}
+
+/* ------------------------------
+   DOB Input
+------------------------------ */
+.dob-box input{
+    width:100%;
+
+    padding:16px;
+
+    border-radius:14px;
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    background:rgba(255,255,255,0.06);
+
+    color:white;
+
+    outline:none;
+}
+
+/* ------------------------------
+   Select Box
+------------------------------ */
+.select-box select{
+   width:100%;
+
+    padding:18px;
+
+    border-radius:16px;
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    background:#2d3250;
+
+    color:white;
+
+    outline:none;
+
+    margin-bottom:25px;
+
+    font-size:1rem;
+
+    cursor:pointer;
+}
+
+/* Dropdown Options */
+.select-box select option{
+
+    background:#2d3250;
+
+    color:white;
+}
+
+/* ------------------------------
+   Terms & Conditions
+------------------------------ */
+.terms{
+    color:white;
+
+    margin-bottom:30px;
+}
+
+.terms label{
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+}
+
+.terms a{
+    color:#00d9ff;
+
+    text-decoration:none;
+}
+
+.terms a:hover{
+    text-decoration:underline;
+}
+
+/* ------------------------------
+   Buttons
+------------------------------ */
+.btn{
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #06b6d4,
+        #3b82f6
+    );
+
+    color:white;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.35s;
+
+    margin-top:10px;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(59,130,246,0.4);
+}
+
+.btn-reset{
+    background:rgba(255,255,255,0.12);
+
+    margin-top:18px;
+}
+
+.btn-reset:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+/* ------------------------------
+   Input Cursor Color
+------------------------------ */
+
+input{
+    caret-color:white;
+}
+
+/* ------------------------------
+   Responsive Design
+------------------------------ */
+@media(max-width:1100px){
+
+    .container{
+        flex-direction:column;
+
+        height:auto;
+    }
+
+    .left-panel,
+    .form-container{
+        width:100%;
+    }
+
+    .left-panel{
+        text-align:center;
+
+        align-items:center;
+    }
+
+    .left-panel p{
+        max-width:100%;
+    }
+
+    .row{
+        flex-direction:column;
+    }
+}
+
+@media(max-width:700px){
+
+    .left-panel h1{
+        font-size:3rem;
+    }
+
+    .registration-form h2{
+        font-size:2.5rem;
+    }
+
+    .form-container{
+        padding:40px 25px;
+    }
+
+    .left-panel{
+        padding:40px 25px;
+    }
+}
+
+/* ------------------------------
+   Chrome Autofill Fix
+------------------------------ */
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill{
+
+    -webkit-text-fill-color: white !important;
+
+    caret-color: white !important;
+
+    transition: background-color 9999s ease-in-out 0s;
+
+    -webkit-box-shadow:
+    0 0 0px 1000px rgba(255,255,255,0.06) inset !important;
+
+    box-shadow:
+    0 0 0px 1000px rgba(255,255,255,0.06) inset !important;
+
+    border:1px solid rgba(255,255,255,0.15) !important;
+
+    font-size:1.1rem !important;
+}
